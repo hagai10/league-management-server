@@ -6,7 +6,7 @@ The server runs a small league of 8 teams. Matches are simulated live, odds are 
 
 ## My part
 
-This was a team project. I wrote most of the backend and also made some smaller changes in the frontend. Backend parts I worked on:
+This was a team project. We started from a template we got in the course (DB config, Main, error handling, base User/login code). On top of that, I wrote most of the backend and some parts of the frontend. Backend parts I worked on:
 
 - Match simulation (`FootballMatch.java`) - each match runs for 30 seconds, goals are spread over that time and the result depends on the teams' attack/defence levels and the odds
 - Odds calculation (`Utils.calculateOdds`) - odds for team 1 / draw / team 2 based on attack, defence and injuries
@@ -14,7 +14,7 @@ This was a team project. I wrote most of the backend and also made some smaller 
 - Bets: validation (match not started yet, valid amount, enough balance), saving the bet and paying out winners
 - User endpoints: create account, login, update details, balance
 
-Mordechai David worked on the backend with me. The frontend (React) was written by Yossi Biton: [league-management-client](https://github.com/hagai10/league-management-client).
+Mordechai David worked on the backend with me. The frontend (React) was written mostly by Yossi Biton: [league-management-client](https://github.com/hagai10/league-management-client).
 
 ## Tech
 
@@ -52,6 +52,6 @@ The server starts on port 8080. Tables are created by Hibernate on first run, an
 ## Things I would do differently today
 
 - Hash passwords instead of saving them as plain text
-- Move the DB settings to environment variables
+- Update the old library versions
 - Use proper auth (JWT) instead of passing a secret in every request
 - Add tests
