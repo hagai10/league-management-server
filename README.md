@@ -14,7 +14,7 @@ This was a team project. We started from a template we got in the course (DB con
 - Bets: validation (match not started yet, valid amount, enough balance), saving the bet and paying out winners
 - User endpoints: create account, login, update details, balance
 
-Mordechai David worked on the backend with me. The frontend (React) was written mostly by Yossi Biton: [league-management-client](https://github.com/hagai10/league-management-client).
+Mordechai David worked on the backend with me. The frontend (React) was written mostly by Yosi Biton: [league-management-client](https://github.com/hagai10/league-management-client).
 
 ## Tech
 
