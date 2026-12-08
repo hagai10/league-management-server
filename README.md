@@ -8,8 +8,8 @@ The server runs a small league of 8 teams. Matches are simulated live, odds are 
 
 This was a team project. We started from a template we got in the course (DB config, Main, error handling, base User/login code). On top of that, I wrote most of the backend and some parts of the frontend. Backend parts I worked on:
 
-- Match simulation (`FootballMatch.java`) - each match runs for 30 seconds, goals are spread over that time and the result depends on the teams' attack/defence levels and the odds
-- Odds calculation (`Utils.calculateOdds`) - odds for team 1 / draw / team 2 based on attack, defence and injuries
+- Match simulation (`FootballMatch.java`) - each match runs for 30 seconds, goals are spread over that time and the result depends on the teams' attack/defense levels and the odds
+- Odds calculation (`Utils.calculateOdds`) - odds for team 1 / draw / team 2 based on attack, defense and injuries
 - League table updates after each match (points, goals, wins/draws/losses)
 - Bets: validation (match not started yet, valid amount, enough balance), saving the bet and paying out winners
 - User endpoints: create account, login, update details, balance
@@ -29,7 +29,7 @@ Mordechai David worked on the backend with me. The frontend (React) was written 
 | Endpoint | What it does |
 |---|---|
 | `POST /create-account` | Register a new user |
-| `POST /login` | Login, returns the user id and a secret used in later requests |
+| `POST /login` | Log in, returns the user id and a secret used in later requests |
 | `POST /update-user` | Update username, password or email |
 | `GET /get-teams` | League table |
 | `GET /get-matches-by-type?type=` | Matches by status: `available`, `live` or `old` |
