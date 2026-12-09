@@ -35,7 +35,7 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import static com.ashcollege.utils.Errors.*;
 
 @RestController
-@CrossOrigin(origins = "http://localhost:3000")
+@CrossOrigin(origins = "http://localhost:5173")
 public class GeneralController {
 
     @Autowired
