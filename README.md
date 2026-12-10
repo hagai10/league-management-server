@@ -47,11 +47,13 @@ Mordechai David worked on the backend with me. The frontend (React) was written 
 ./mvnw spring-boot:run
 ```
 
-The server starts on port 8080. Tables are created by Hibernate on first run, and the teams and matches are created automatically.
+On Windows use `mvnw.cmd spring-boot:run`. You don't need to install Maven.
+
+The server starts on port 8080.
 
 ## Things I would do differently today
 
 - Hash passwords instead of saving them as plain text
-- Update the old library versions
+- Upgrade from Spring Boot 2.5 to Spring Boot 3
 - Use proper auth (JWT) instead of passing a secret in every request
 - Add tests
