@@ -49,7 +49,7 @@ Mordechai David worked on the backend with me. The frontend (React) was written 
 
 On Windows use `mvnw.cmd spring-boot:run`. You don't need to install Maven.
 
-The server starts on port 8080.
+The server starts on port 8080. Tables are created by Hibernate on first run, and the teams and matches are created automatically.
 
 ## Things I would do differently today
 
